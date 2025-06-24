@@ -2,14 +2,16 @@
 
 Notes are used to describe something and make notes regarding some details or specifics of implementation. They are highlighted like it is shown below:
 
-> ### Note: 
+> **Note!** 
+>
 > K0rdent management objects are run in the kcm-system namespace. Child cluster-related objects should be separated from the k0rdent management ones. In this particular test environment, we will deploy all child-related objects into the default namespace.
 
 
 # Warnings
 Warnings are used to draw attention and describe something important. They are highlighted like the following: 
 
-> ### Warning! 
+> **Warning!** 
+> 
 > Options ahead! Please read the options carefully and choose the one that is more suitable for you, either Option A or Option B.
 >
 > Options:

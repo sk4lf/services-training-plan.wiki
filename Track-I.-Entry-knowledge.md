@@ -1,0 +1,1 @@
+Establish a comprehensive knowledge base for engineers to operate confidently in the Kubernetes and containerized environment, and ensure they are ready to deploy, maintain, and enhance K0rdent.

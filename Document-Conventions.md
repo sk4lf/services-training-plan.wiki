@@ -66,8 +66,6 @@ This is an example how the table looks like
 
 # Links
 
-## Topic Links
-
 The links looks like the following
 
 - [Link 1](https://foo.bar)

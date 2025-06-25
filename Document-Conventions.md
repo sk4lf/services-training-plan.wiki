@@ -55,4 +55,11 @@ Some pieces of the commands, code, or file content should be adjusted for the pa
 And the images with diagrams or screenshots will look like that:
 ![image](https://github.com/user-attachments/assets/584f2a01-b0cb-43b6-9df5-7c52aacd82f6)
 
+# Table
+This is an example how the table looks like
 
+| Month    | Savings |
+| -------- | ------- |
+| January  | $250    |
+| February | $80     |
+| March    | $420    |
